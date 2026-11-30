@@ -18,7 +18,7 @@ A modern and responsive productivity dashboard website built using HTML, CSS, an
 
 🚀 Live Demo
 
-https://8bit-nikhil.github.io/dashboard/
+https://8bit-nikhil.github.io/ALLTAB/
 
 📁 Project Structure
 
